@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biodata -Maryam's Space-| IMD318</title>
+ <link rel="icon" type="image/gif" href="images/flowers_gif-transparent_flower_gif-pink_flower-blue_flower.gif">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+
+  <header>
+    <h1>&#9733; Biodata &#9733;</h1>
+    <p class="float-text">Get to know me better!</p>
+     <div class="cute-audio-box">
+    
+    <audio controls autoplay loop>
+      <source src="music/Piki - Fancy Park (freetouse.com).mp3"audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+  </header>
+
+  <!-- ANIMATED LIVE CLOCK + WORDS UNDERNEATH -->
+  <div class="clock-container">
+    <div id="live-clock" class="animated-clock">00:00:00</div>
+    <p id="clock-words" class="clock-greeting">Loading greeting...</p>
+  </div>
+
+  <script>
+    function runAnimatedClock() {
+      const now = new Date();
+      const hour = now.getHours();
+
+      // Updates the animated digital clock every second
+      document.getElementById("live-clock").innerHTML = "&#9200; " + now.toLocaleTimeString();
+
+      // Updates the words underneath based on the time of day
+      let message = "Welcome to Maryam's Digital Portfolio!";
+      if (hour < 12) {
+        message = "Good Morning! Have a productive day exploring my website.";
+      } else if (hour <= 15) {
+        message = "Good Afternoon! Thanks for stopping by my IMD318 e-portfolio.";
+      } else if (hour <= 19) {
+        message = "Good Evening! Relax and enjoy browsing my portfolio.";
+      }else {
+        message = "Good Night! Thanks for visiting my website.";
+      }
+
+      document.getElementById("clock-words").innerHTML = message;
+    }
+
+    runAnimatedClock();
+    setInterval(runAnimatedClock, 1000);
+  </script>
+  
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="Biodata.html" class="active">Biodata</a>
+    <a href="Experience.html">Experience</a>
+    <a href="Education.html">Education</a>
+    <a href="Family.html">Family</a>
+    <a href="Gallery.html">Gallery</a>
+    <a href="FavSongs.html">Playlist</a>
+  </nav>
+
+ 
+  <!-- MAIN CONTENT AREA -->
+  <main>
+
+    <!-- Top White Card: Profile Photo + Quick Facts -->
+    <section class="card">
+      <h2>My Biodata</h2>
+      
+      <div class="side-by-side" style="margin-top: 15px;">
+        <!-- Replace src with your own portrait photo -->
+        <img src="images/sem-2.jpeg" alt="My Portrait" style="width: 220px; height: 260px; object-fit: cover; border-radius: 12px; border: 3px solid #673ab7;">
+        
+        <div>
+          <h3 style="color: #673ab7; margin-bottom: 10px;">Maryam Atiqah Binti Mohd Jelani</h3>
+          <p><b>Student ID:</b> 2027788670</p>
+          <p><b>Program:</b> Diploma in Information Management (IM110)</p>
+          <p><b>Semester:</b> Semester 5</p>
+          <p><b>Institution:</b> Universiti Teknologi MARA (UiTM)</p>
+          <p><b>Hometown:</b> Senai, Johor</p>
+          <p><b>Email:</b> 2027788670@uitm.edu.my</p>
+          <p style="margin-top: 10px;"><i>"Organizing information today to build a smarter tomorrow."</i></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pure HTML & CSS Tabs -->
+    <section>
+      <input type="radio" name="page-tabs" id="tab1" class="tab-radio" checked>
+      <label for="tab1" class="tab-label">About Me</label>
+
+      <input type="radio" name="page-tabs" id="tab2" class="tab-radio">
+      <label for="tab2" class="tab-label">Hobbies &amp; Favorites</label>
+
+      <input type="radio" name="page-tabs" id="tab3" class="tab-radio">
+      <label for="tab3" class="tab-label">Future Goals</label>
+
+      <!-- Tab 1 -->
+      <div id="box1" class="tab-box">
+        <h3>Get to Know Me</h3>
+        <p>I am a dedicated and curious Semester 5 student at Universiti Teknologi MARA (UiTM). Friends usually describe me as organized, thoughtful, and someone who enjoys bringing calm, aesthetic structure to everything I work on—whether it is arranging digital records or designing a clean webpage.</p><br>
+        <p>Growing up in Senai, Johor, I learned the value of curiosity, patience, and staying close to family. Studying Information Management has given me the opportunity to combine structured thinking with creativity, especially through projects like hand-coding this personal e-portfolio.</p>
+      </div>
+
+      <!-- Tab 2 -->
+      <div id="box2" class="tab-box">
+        <h3>Hobbies &amp; Little Joys</h3>
+        <ul class="purple-list">
+          <li><b>Baking &amp; Cooking:</b> Spending weekends baking cookies and trying out sweet treats with friends.</li>
+          <li><b>Cafe Exploring:</b> Discovering cozy local cafes and enjoying good coffee after busy assignment weeks.</li>
+          <li><b>Everyday Photography:</b> Capturing candid moments, campus sunsets, and memories with classmates.</li>
+          <li><b>Creative Design:</b> Playing around with color palettes, layouts, and learning front-end web design.</li>
+          <li><b>Favorite Colors:</b> Deep Purple &amp; Aesthetic Soft Grey.</li>
+        </ul>
+      </div>
+
+      <!-- Tab 3 -->
+      <div id="box3" class="tab-box">
+        <h3>My Aspirations &amp; Goals</h3>
+        <p><b>Short-Term Goal:</b> Successfully complete my Semester 5 coursework at UiTM with strong academic results, sharpen my web content management skills, and build a meaningful digital portfolio.</p><br>
+        <p><b>Long-Term Goal:</b> Graduate with flying colors in Information Management and build a career as an Information Officer, Records Specialist, or Digital Content Coordinator where I can help organizations manage knowledge efficiently.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <a href="#top" class="back-to-top">&uarr; Top</a>
+  <!-- FOOTER -->
+  <footer>
+    <p><b>Statement of Responsibility &amp; Ownership:</b> This website is created solely for the IMD318 Individual Project at Universiti Teknologi MARA (UiTM). All personal content belongs to Maryam Atiqah Binti Mohd Jelani (December 2026)&copy;.</p>
+    <p>Date Created: 15 October 2026 | Last Updated: 9 December 2026</p>
+  </footer>
+
+</body>
+</html>

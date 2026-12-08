@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Family -Maryam's Space-| IMD318</title>
+ <link rel="icon" type="image/gif" href="C:\Users\User\OneDrive\Pictures\Saved Pictures\flowers_gif-transparent_flower_gif-pink_flower-blue_flower.gif" />
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+
+  <header>
+    <h1>&#9733; Family &#9733;</h1>
+    <p class="float-text">Built on love, laughter, and loud dinners.</p>
+  <div class="cute-audio-box">
+    
+    <audio controls autoplay loop>
+      <source src="music/Piki - Fancy Park (freetouse.com).mp3"audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+  </header>
+
+  <!-- ANIMATED LIVE CLOCK + WORDS UNDERNEATH -->
+  <div class="clock-container">
+    <div id="live-clock" class="animated-clock">00:00:00</div>
+    <p id="clock-words" class="clock-greeting">Loading greeting...</p>
+  </div>
+
+  <script>
+    function runAnimatedClock() {
+      const now = new Date();
+      const hour = now.getHours();
+
+      // Updates the animated digital clock every second
+      document.getElementById("live-clock").innerHTML = "&#9200; " + now.toLocaleTimeString();
+
+      // Updates the words underneath based on the time of day
+      let message = "Welcome to Maryam's Space!";
+      if (hour < 12) {
+        message = "Good Morning! Have a productive day exploring my website.";
+      } else if (hour <= 15) {
+        message = "Good Afternoon! Thanks for stopping by my space.";
+      } else if (hour <= 19) {
+        message = "Good Evening! Relax and enjoy browsing my portfolio.";
+      }else {
+        message = "Good Night! Thanks for visiting my website.";
+      }
+
+      document.getElementById("clock-words").innerHTML = message;
+    }
+
+    runAnimatedClock();
+    setInterval(runAnimatedClock, 1000);
+  </script>
+  
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="Biodata.html">Biodata</a>
+    <a href="Experience.html">Experience</a>
+    <a href="Education.html">Education</a>
+    <a href="Family.html" class="active">Family</a>
+    <a href="Gallery.html">Gallery</a>
+    <a href="FavSongs.html">Playlist</a>
+  </nav>
+
+ 
+<!-- MAIN CONTENT AREA -->
+  <main>
+
+    <!-- Top White Card: Family Overview & Group Photo -->
+    <section class="card">
+      <h2>My Beloved Family</h2>
+      
+      <div class="side-by-side" style="margin-top: 15px;">
+        <div class="photo-card"> <style="width: 100%; margin-top: 15px; margin-bottom: 18px;">
+          <!-- Replace with your family Raya or gathering photo
+          <img src="C:\Users\User\OneDrive\Pictures\Saved Pictures\Kaklong's wedding.jpeg" alt="My Family" style="width: 100%; height: auto; display: block; border-radius: 10px; border: 3px solid #673ab7;">
+        </div>
+
+        <div>
+          <h3 style="color: #673ab7; margin-bottom: 10px;">A Household Full of Love &amp; Laughter</h3>
+          <p>Growing up in a big family with <b>10 siblings</b> means there is never a quiet or boring day at home! From lively weekend gatherings to always having someone to lean on, my family is my biggest source of strength, humor, and inspiration.</p><br>
+          <p>Everything I am today is shaped by the patience of my parents and the unbreakable bond I share with my brothers and sisters.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pure HTML & CSS Tabs -->
+    <section>
+      <input type="radio" name="page-tabs" id="tab1" class="tab-radio" checked>
+      <label for="tab1" class="tab-label">My Parents</label>
+
+      <input type="radio" name="page-tabs" id="tab2" class="tab-radio">
+      <label for="tab2" class="tab-label">The 10 Siblings</label>
+
+      <input type="radio" name="page-tabs" id="tab3" class="tab-radio">
+      <label for="tab3" class="tab-label">Family Memories</label>
+
+      <!-- Tab 1: Parents -->
+      <div id="box1" class="tab-box">
+        <h3>The Pillars of Our Family</h3>
+        <div class="side-by-side" style="margin-top: 15px;">
+          <img src="C:\Users\User\OneDrive\Pictures\Saved Pictures\Umi abah di Terengganu.jpeg" alt="My Parents" style="width: 220px; height: 180px; object-fit: cover; border-radius: 8px;">
+          <div>
+            <p><b>Father:</b> Mohd Jelani Bin Ramly &mdash; Primary school teacher, Dedicated hard worker &amp; role model</p><br>
+            <p><b>Mother:</b> Wan Rudzina Binti Wan Mansor &mdash; Secondary school teacher, The heart of our home &amp; best cook</p><br>
+            <p>Raising 10 children takes endless patience, wisdom, and unconditional love. My parents taught us to always respect one another, value education, and stay united no matter how busy life gets.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 2: 10 Siblings Table -->
+      <div id="box2" class="tab-box">
+        <h3>Meet the 10 Siblings</h3>
+        <p style="margin-bottom: 12px;">Here is our full sibling lineup from eldest to youngest:</p>
+
+        <table style="width: 100%; border-collapse: collapse;">
+          <thead>
+            <tr style="background-color: #673ab7; color: white; text-align: left;">
+              <th style="padding: 10px; border: 1px solid #ddd;">#</th>
+              <th style="padding: 10px; border: 1px solid #ddd;">Name</th>
+              <th style="padding: 10px; border: 1px solid #ddd;">Current Path</th>
+              <th style="padding: 10px; border: 1px solid #ddd;">Family Role / Fun Fact</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="padding: 10px; border: 1px solid #ddd;">1st</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">Mardhiyyah MJ</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">An Accountant</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">The reliable eldest advisor</td>
+            </tr>
+            <tr>
+              <td style="padding: 10px; border: 1px solid #ddd;">2nd</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">Abdullah Abbas MJ</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">Businessman</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">The ambitious second child</td>
+            </tr>
+            <tr>
+              <td style="padding: 10px; border: 1px solid #ddd;">3rd</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">Humaira' MJ</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">Teacher</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">The Michelin Chef of the family</td>
+            </tr>
+            <tr>
+              <td style="padding: 10px; border: 1px solid #ddd;">4th</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">Muhammad Haqqul Yaqin MJ</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">Counselor</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">The wise brother</td>
+            </tr>
+            <!-- Highlighted row for Maryam (move this highlight to whichever birth order number you are!) -->
+            <tr>
+              <td style="padding: 10px; border: 1px solid #ddd;">5th</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">Radhiah MJ</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">Alchemist</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">The braniac sister</td>
+            </tr>
+            <tr>
+              <td style="padding: 10px; border: 1px solid #ddd;">6th</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">Sarah Mujahidah MJ</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">Data Analyst</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">The comedian sister</td>
+            </tr>
+            <tr>
+              <td style="padding: 10px; border: 1px solid #ddd;">7th</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">Ahmad Hassan MJ</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">Final Year Student, UiTM</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">The academic brother</td>
+            </tr>
+            <tr style="background-color: #f3e5f5; font-weight: bold;">
+              <td style="padding: 10px; border: 1px solid #ddd;">8th</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">Maryam Atiqah MJ (Me!)</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">Semester 5 Student, UiTM</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">The organizer &amp; resident baker</td>
+            </tr>
+            <tr>
+              <td style="padding: 10px; border: 1px solid #ddd;">9th</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">Zinnirah MJ</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">First Year Student, KMS</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">The energetic little sister</td>
+            </tr>
+            <tr>
+              <td style="padding: 10px; border: 1px solid #ddd;">10th</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">Mashithah MJ</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">High School / Bongsu</td>
+              <td style="padding: 10px; border: 1px solid #ddd;">The spoiled youngest (Bongsu)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Tab 3: Family Memories -->
+      <div id="box3" class="tab-box">
+        <h3>Favorite Family Traditions</h3>
+        <div class="photo-row">
+          <div class="photo-card">
+            <img src="C:\Users\User\OneDrive\Pictures\Saved Pictures\raya 2026.jpeg" alt="Hari Raya Celebration">
+            <div class="photo-label">Hari Raya Together</div>
+          </div>
+          <div class="photo-card">
+            <img src="C:\Users\User\OneDrive\Pictures\Saved Pictures\family day.jpeg" alt="Family Day">
+            <div class="photo-label">Family Day</div>
+          </div>
+          <div class="photo-card">
+            <img src="C:\Users\User\OneDrive\Pictures\Saved Pictures\pantai chendering.jpeg" alt="Siblings Outing">
+            <div class="photo-label">Sibling Hangout</div>
+          </div>
+        </div>
+        <ul class="purple-list">
+          <li><b>Hari Raya Morning:</b> Coordinating matching family outfits and taking chaotic group photos with all 12 of us in one frame.</li>
+          <li><b>Weekend Cooking &amp; Baking:</b> Making huge batches of food and desserts whenever everyone comes home from university or work.</li>
+          <li><b>Late-Night Catch-Ups:</b> Sharing stories, jokes, and advice whenever we gather in the living room.</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <a href="#top" class="back-to-top">&uarr; Top</a>
+  <!-- FOOTER -->
+  <footer>
+    <p><b>Statement of Responsibility &amp; Ownership:</b> This website is created solely for the IMD318 Individual Project at Universiti Teknologi MARA (UiTM). All personal content belongs to Maryam Atiqah Binti Mohd Jelani (December 2026)&copy;.</p>
+    <p>Date Created: 15 October 2026 | Last Updated: 9 December 2026</p>
+  </footer>
+
+</body>
+</html>

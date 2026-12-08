@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Maryam's Space -| IMD318</title>
+ <link rel="icon" type="image/gif" href="images/flowers_gif-transparent_flower_gif-pink_flower-blue_flower.gif" />
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  
+  <header>
+    <h1>&#9733; Gallery &#9733;</h1>
+    <p class="float-text">My Memories and Moments</p>
+  </header>
+
+  <!-- ANIMATED LIVE CLOCK + WORDS UNDERNEATH -->
+  <div class="clock-container">
+    <div id="live-clock" class="animated-clock">00:00:00</div>
+    <p id="clock-words" class="clock-greeting">Loading greeting...</p>
+  </div>
+
+  <script>
+    function runAnimatedClock() {
+      const now = new Date();
+      const hour = now.getHours();
+
+      // Updates the animated digital clock every second
+      document.getElementById("live-clock").innerHTML = "&#9200; " + now.toLocaleTimeString();
+
+      // Updates the words underneath based on the time of day
+      let message = "Welcome to Maryam's Digital Portfolio!";
+      if (hour < 12) {
+        message = "Good Morning! Have a productive day exploring my website.";
+      } else if (hour <= 15) {
+        message = "Good Afternoon! Thanks for stopping by my IMD318 e-portfolio.";
+      } else if (hour <= 19) {
+        message = "Good Evening! Relax and enjoy browsing my portfolio.";
+      }else {
+        message = "Good Night! Thanks for visiting my website.";
+      }
+
+      document.getElementById("clock-words").innerHTML = message;
+    }
+
+    runAnimatedClock();
+    setInterval(runAnimatedClock, 1000);
+  </script>
+  
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="Biodata.html">Biodata</a>
+    <a href="Experience.html">Experience</a>
+    <a href="Education.html">Education</a>
+    <a href="Family.html">Family</a>
+    <a href="Gallery.html " class="active">Gallery</a>
+    <a href="FavSongs.html">Playlist</a>
+  </nav>
+
+<!-- MAIN CONTENT AREA -->
+  <main>
+
+    <!-- Quick Anchor Jump Bar -->
+    <section class="card" style="text-align: center; padding: 14px;">
+      <b>Quick Jump:</b> &nbsp;
+      <a href="#video-showcase">Video Clips</a> &nbsp;|&nbsp;
+      <a href="#photo-collections">Photo Albums</a> &nbsp;|&nbsp;
+    </section>
+
+    <!-- Top White Card: Video Showcase -->
+    <section id="video-showcase" class="card">
+      <h2>My Video Memories</h2>
+      <p>Here are a few short video clips from my <u>5<sup>th</sup> semester</u> life at <abbr title="Universiti Teknologi MARA">UiTM</abbr> and fun moments outside of class. Press play to watch!</p>
+
+      <div class="side-by-side" style="margin-top: 18px; align-items: flex-start;">
+        <!-- Video 1 -->
+        <div style="flex: 1; background-color: #f3e5f5; padding: 14px; border-radius: 12px; border: 2px solid #d1c4e9;">
+          <h3 style="color: #673ab7; margin-bottom: 8px;">1. Campus Life at UiTM</h3>
+          <video controls style="width: 100%; border-radius: 8px; display: block;">
+            <source src="videos/campus_fun_walk.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 8px; font-size: 0.9rem;"><i>Briskwalk around campus ring.</i></p>
+        </div>
+
+        <!-- Video 2 -->
+        <div style="flex: 1; background-color: #f3e5f5; padding: 14px; border-radius: 12px; border: 2px solid #d1c4e9;">
+          <h3 style="color: #673ab7; margin-bottom: 8px;">2. Weekend Hangout</h3>
+          <video controls style="width: 100%; border-radius: 8px; display: block;">
+            <source src="videos/weekend_outing_with_friends.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p style="margin-top: 8px; font-size: 0.9rem;"><i>Spending quality time with friends and enjoying the weekend vibes.</i></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pure HTML & CSS Photo Album Tabs -->
+    <section id="photo-collections">
+      <input type="radio" name="page-tabs" id="tab1" class="tab-radio" checked>
+      <label for="tab1" class="tab-label">Campus &amp; Friends</label>
+
+      <input type="radio" name="page-tabs" id="tab2" class="tab-radio">
+      <label for="tab2" class="tab-label">Family &amp; Vibes</label>
+
+      <input type="radio" name="page-tabs" id="tab3" class="tab-radio">
+      <label for="tab3" class="tab-label">Useful Portals</label>
+
+      <!-- Tab 1: Campus & Friends Photos -->
+      <div id="box1" class="tab-box">
+        <h3>University &amp; Friendship Snapshots</h3>
+        <div class="photo-row" style="margin-top: 15px;">
+          <div class="photo-card">
+            <img src="images/weekend-outing.jpeg" alt="Friends Weekend Outing">
+            <div class="photo-label">My Weekend Friend</div>
+          </div>
+          <div class="photo-card">
+            <img src="images/baking-cookies.jpeg" alt="Baking Cookies with Friends">
+            <div class="photo-label">Baking Session</div>
+          </div>
+          <div class="photo-card">
+            <img src="images/study-group.jpeg" alt="Study Group Session">
+            <div class="photo-label">Study Group</div>
+          </div>
+        </div>
+
+        <h4 style="color: #673ab7; margin-top: 15px;">Top 3 Things I Love Photographing:</h4>
+        <ol style="margin-left: 22px; margin-top: 8px; line-height: 1.8;">
+          <li>Candid group photos with my classmates</li>
+          <li>Freshly baked cookies and aesthetic cafe drinks (made with love and H<sub>2</sub>O!)</li>
+          <li>Evening skies and quiet library corners around campus</li>
+        </ol>
+      </div>
+
+      <!-- Tab 2: Family & Celebration Photos -->
+      <div id="box2" class="tab-box">
+        <h3>Family &amp; Everyday Joys</h3>
+        <div class="photo-row" style="margin-top: 15px;">
+          <div class="photo-card">
+            <img src="images/Kaklong's_wedding.jpeg" alt="Kaklong's Wedding">
+            <div class="photo-label">The Jelani Family</div>
+          </div>
+          <div class="photo-card">
+            <img src="images/raya-2026.jpeg" alt="Hari Raya Celebration">
+            <div class="photo-label">Hari Raya Memories</div>
+          </div>
+          <div class="photo-card">
+            <img src="images/cafe_exploring.jpeg" alt="Cafe Exploring">
+            <div class="photo-label">Cafe Hunting</div>
+          </div>
+        </div>
+
+        <pre style="background-color: #f3e5f5; padding: 10px; border-radius: 8px; margin-top: 15px; text-align: center; color: #4a148c;">
+★ ─────── Every picture tells a story worth keeping ─────── ★
+        </pre>
+      </div>
+
+      <!-- Tab 3: External Links via Image Thumbnails -->
+      <div id="box3" class="tab-box">
+        <h3>Explore More (Click Any Thumbnail)</h3>
+        <p style="margin-bottom: 15px;">Click on the image thumbnails below to visit my university portals in a new tab:</p>
+
+        <div class="photo-row">
+          <a href="https://www.uitm.edu.my" target="_blank" title="Visit UiTM Official Website">
+            <img src="images/UiTM-Logo.png" alt="UiTM Official Website" style="width: 220px; height: 120px; object-fit: contain; background-color: #ffffff; padding: 12px; border: 2px solid #673ab7; border-radius: 10px;">
+          </a>
+          <a href="https://ufuture.uitm.edu.my/home/" target="_blank" title="Visit UiTM UFUTURE">
+            <img src="images/uFuture_Logo-change02.png" alt="UiTM UFUTURE Portal"style="width: 220px; height: 120px; object-fit: contain; background-color: #ffffff; padding: 12px; border: 2px solid #673ab7; border-radius: 10px;">
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <a href="#top" class="back-to-top">&uarr; Top</a>
+  <!-- FOOTER -->
+  <footer>
+    <p><b>Statement of Responsibility &amp; Ownership:</b> This website is created solely for the IMD318 Individual Project at Universiti Teknologi MARA (UiTM). All personal content belongs to Maryam Atiqah Binti Mohd Jelani (December 2026)&copy;.</p>
+    <p>Date Created: 15 October 2026 | Last Updated: 9 December 2026</p>
+  </footer>
+</body>
+</html>

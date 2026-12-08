@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Playlist - Maryam | IMD318</title>
+  <link rel="icon" type="image/gif" href="images/flowers_gif-transparent_flower_gif-pink_flower-blue_flower.gif">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Playlist Card Styling */
+    .playlist-box {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .song-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      background-color: #f3e5f5;
+      border: 2px solid #d1c4e9;
+      border-radius: 12px;
+      padding: 14px 18px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .song-row:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(74, 20, 140, 0.15);
+    }
+
+    .track-details {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .track-num {
+      width: 34px;
+      height: 34px;
+      background-color: #673ab7;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 0.95rem;
+    }
+
+    .track-name {
+      font-weight: bold;
+      color: #4a148c;
+      font-size: 1.05rem;
+    }
+
+    .track-artist {
+      font-size: 0.85rem;
+      color: #5e35b1;
+    }
+
+    .song-row audio {
+      height: 36px;
+      max-width: 260px;
+    }
+  </style>
+</head>
+<body id="top">
+
+  <header>
+    <h1>&#127925; Maryam&rsquo;s Playlist &#127925;</h1>
+    <p class="float-text">5 Study, Coding &amp; Chill Favorites</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="Biodata.html">Biodata</a>
+    <a href="Experience.html">Experience</a>
+    <a href="Education.html">Education</a>
+    <a href="Family.html">Family</a>
+    <a href="Gallery.html">Gallery</a>
+    <a href="FavSongs.html" class="active">Playlist</a>
+  </nav>
+
+  <main>
+    <section class="card">
+      <h2>Top 5 Comfort Tracks</h2>
+      <p>Here are 5 songs I love listening to while coding HTML/CSS, revising for exams, or relaxing after class. Press play on any track below!</p>
+
+      <div class="playlist-box">
+        <!-- Song 1 -->
+        <div class="song-row">
+          <div class="track-details">
+            <div class="track-num">1</div>
+            <div>
+              <div class="track-name">Fancy Park</div>
+              <div class="track-artist">Piki &bull; Chill Coding Vibes</div>
+            </div>
+          </div>
+          <audio controls>
+            <source src="music/Quincas Moreira - Rainbow Forest.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+          </audio>
+        </div>
+
+        <!-- Song 2 -->
+        <div class="song-row">
+          <div class="track-details">
+            <div class="track-num">2</div>
+            <div>
+              <div class="track-name">Midnight Study Session</div>
+              <div class="track-artist">Lo-Fi Beats &bull; Late Night Revision</div>
+            </div>
+          </div>
+          <audio controls>
+            <source src="music/Anders Baldwin, Brady Hoffman, Luke Barker, Alice Shelton - One Fine Day.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+          </audio>
+        </div>
+
+        <!-- Song 3 -->
+        <div class="song-row">
+          <div class="track-details">
+            <div class="track-num">3</div>
+            <div>
+              <div class="track-name">Lavender Skies</div>
+              <div class="track-artist">Acoustic Dream &bull; Evening Walk</div>
+            </div>
+          </div>
+          <audio controls>
+            <source src="music/Vibe Tracks - About That Oldie.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+          </audio>
+        </div>
+
+        <!-- Song 4 -->
+        <div class="song-row">
+          <div class="track-details">
+            <div class="track-num">4</div>
+            <div>
+              <div class="track-name">Sunday Baking</div>
+              <div class="track-artist">Cafe Jazz &bull; Kitchen Mood</div>
+            </div>
+          </div>
+          <audio controls>
+            <source src="music/Aaron Kenny - Gaiety in the Golden Age.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+          </audio>
+        </div>
+
+        <!-- Song 5 -->
+        <div class="song-row">
+          <div class="track-details">
+            <div class="track-num">5</div>
+            <div>
+              <div class="track-name">Semester 5 Finale</div>
+              <div class="track-artist">Upbeat Pop &bull; Celebration</div>
+            </div>
+          </div>
+          <audio controls>
+            <source src="music/Dan Henig - Subway Dreams.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+          </audio>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a href="#top" class="back-to-top">&uarr; Top</a>
+
+  <footer>
+    <p><b>Statement of Responsibility &amp; Ownership:</b> This website is created solely for the IMD318 Individual Project at Universiti Teknologi MARA (UiTM). All personal content belongs to Maryam Atiqah Binti Mohd Jelani (December 2026)&copy;.</p>
+    <p>Date Created: 15 October 2026 | Last Updated: 9 December 2026</p>
+  </footer>
+
+  <!-- Auto-pause other tracks when a new song plays -->
+  <script>
+    const players = document.querySelectorAll("audio");
+    players.forEach(player => {
+      player.addEventListener("play", () => {
+        players.forEach(other => {
+          if (other !== player) other.pause();
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>

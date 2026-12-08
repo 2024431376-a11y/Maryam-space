@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Education -Maryam's Space-| IMD318</title>
+ <link rel="icon" type="image/gif" href="images/flowers_gif-transparent_flower_gif-pink_flower-blue_flower.gif" />
+  
+  <link rel="stylesheet" href="style.css">
+  <div class="cute-audio-box">
+    
+</head>
+<body id="top">
+
+
+  <header>
+    <h1>&#9733; Education &#9733;</h1>
+    <p class="float-text">My academic journey</p>
+    <div class="cute-audio-box">
+    <audio controls autoplay loop>
+      <source src="music/Piki - Fancy Park (freetouse.com).mp3"audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+    </div>
+  </header>
+
+  <!-- ANIMATED LIVE CLOCK + WORDS UNDERNEATH -->
+  <div class="clock-container">
+    <div id="live-clock" class="animated-clock">00:00:00</div>
+    <p id="clock-words" class="clock-greeting">Loading greeting...</p>
+  </div>
+
+  <script>
+    function runAnimatedClock() {
+      const now = new Date();
+      const hour = now.getHours();
+
+      // Updates the animated digital clock every second
+      document.getElementById("live-clock").innerHTML = "&#9200; " + now.toLocaleTimeString();
+
+      // Updates the words underneath based on the time of day
+      let message = "Welcome to Maryam's Digital Portfolio!";
+      if (hour < 12) {
+        message = "Good Morning! Have a productive day exploring my website.";
+      } else if (hour <= 15) {
+        message = "Good Afternoon! Thanks for stopping by my IMD318 e-portfolio.";
+      } else if (hour <= 19) {
+        message = "Good Evening! Relax and enjoy browsing my portfolio.";
+      }else {
+        message = "Good Night! Thanks for visiting my website.";
+      }
+
+      document.getElementById("clock-words").innerHTML = message;
+    }
+
+    runAnimatedClock();
+    setInterval(runAnimatedClock, 1000);
+  </script>
+  
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="Biodata.html">Biodata</a>
+    <a href="Experience.html">Experience</a>
+    <a href="Education.html" class="active">Education</a>
+    <a href="Family.html">Family</a>
+    <a href="Gallery.html">Gallery</a>
+    <a href="FavSongs.html">Playlist</a>
+  </nav>
+
+ 
+<!-- MAIN CONTENT AREA -->
+  <main>
+
+    <!-- Top White Card: Academic Timeline Table -->
+    <section class="card">
+      <h2>My Educational Background</h2>
+      <p>Education has always been an important stepping stone in shaping how I think, organize information, and solve problems. Here is a summary of my academic journey from school to university:</p>
+
+      <table style="width: 100%; border-collapse: collapse; margin-top: 15px;">
+        <thead>
+          <tr style="background-color: #673ab7; color: white; text-align: left;">
+            <th style="padding: 12px; border: 1px solid #ddd;">Level</th>
+            <th style="padding: 12px; border: 1px solid #ddd;">Institution</th>
+            <th style="padding: 12px; border: 1px solid #ddd;">Years</th>
+            <th style="padding: 12px; border: 1px solid #ddd;">Qualification / Focus</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="background-color: #f3e5f5;">
+            <td style="padding: 12px; border: 1px solid #ddd;"><b>Tertiary (Current)</b></td>
+            <td style="padding: 12px; border: 1px solid #ddd;">Universiti Teknologi MARA (UiTM)</td>
+            <td style="padding: 12px; border: 1px solid #ddd;">2024 &ndash; Present</td>
+            <td style="padding: 12px; border: 1px solid #ddd;">Diploma in Information Management (Semester 5)</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px; border: 1px solid #ddd;"><b>Secondary School</b></td>
+            <td style="padding: 12px; border: 1px solid #ddd;">Senai Private Secondary School</td>
+            <td style="padding: 12px; border: 1px solid #ddd;">2019 &ndash; 2023]</td>
+            <td style="padding: 12px; border: 1px solid #ddd;">Sijil Pelajaran Malaysia (SPM)</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px; border: 1px solid #ddd;"><b>Primary School</b></td>
+            <td style="padding: 12px; border: 1px solid #ddd;">Senai Private Primary School</td>
+            <td style="padding: 12px; border: 1px solid #ddd;">2013 &ndash; 2018</td>
+            <td style="padding: 12px; border: 1px solid #ddd;">Primary Education (UPSR)</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+<!-- STANDARD UNORDERED LIST (Criterion 4: Weight 2) -->
+<h4 style="color: #673ab7; margin-top: 12px;">Core Tools Learned in Diploma:</h4>
+<ul style="list-style-type: square; margin-left: 25px; line-height: 1.8;">
+  <li>Visual Studio Code (HTML5 &amp; CSS3 Web Development)</li>
+  <li>Microsoft Office &amp; Digital Filing Systems</li>
+  <li>Canva Graphic &amp; Layout Design</li>
+</ul>
+
+<!-- 2nd ORDERED LIST (Criterion 4: Weight 2) -->
+<h4 style="color: #673ab7; margin-top: 12px;">Top 3 Study Habits That Help Me Succeed:</h4>
+<ol type="I" style="margin-left: 25px; line-height: 1.8;">
+  <li>Organizing lecture notes into color-coded digital folders</li>
+  <li>Starting coding and group assignments early</li>
+  <li>Reviewing past exam questions with classmates at the library</li>
+</ol>
+
+    <!-- Pure HTML & CSS Tabs -->
+    <section>
+      <input type="radio" name="page-tabs" id="tab1" class="tab-radio" checked>
+      <label for="tab1" class="tab-label">UiTM Semester 5</label>
+
+      <input type="radio" name="page-tabs" id="tab2" class="tab-radio">
+      <label for="tab2" class="tab-label">Achievements</label>
+
+      <input type="radio" name="page-tabs" id="tab3" class="tab-radio">
+      <label for="tab3" class="tab-label">Study Memories</label>
+
+      <!-- Tab 1: Current Semester -->
+      <div id="box1" class="tab-box">
+        <h3>Diploma in Information Management (UiTM)</h3>
+        <p style="margin-bottom: 12px;">Studying Information Management has taught me how organizations store, retrieve, and present knowledge effectively. Some of my favorite subjects and focus areas include:</p>
+        <ul class="purple-list">
+          <li><b>IMD318 &ndash; Introduction to Web Content Management &amp; Design:</b> Building structured, accessible websites from scratch using HTML5 and CSS.</li>
+          <li><b>Records &amp; Archives Management:</b> Learning systematic classification, preservation, and digital recordkeeping.</li>
+          <li><b>Information Retrieval &amp; Cataloging:</b> Organizing metadata and databases so users can find information quickly.</li>
+          <li><b>Information Literacy &amp; Reference Services:</b> Evaluating credible sources and assisting users with research needs.</li>
+        </ul>
+      </div>
+
+      <!-- Tab 2: Achievements & Co-Curricular -->
+      <div id="box2" class="tab-box">
+        <h3>Academic &amp; Co-Curricular Highlights</h3>
+        <ul class="purple-list">
+          <li><b>UiTM Academic Progress:</b> Consistently maintained good academic standing across Semesters 1 to 5.</li>
+          <li><b>Faculty &amp; Club Participation:</b> Active member in Information Management student programs and workshops.</li>
+          <li><b>Secondary School Involvement:</b>School Librarian</li>
+          <li><b>Co-Curricular Activities:</b> Kadet Remaja Sekolah Participant</li>
+        </ul>
+      </div>
+
+      <!-- Tab 3: Campus & Study Photos -->
+      <div id="box3" class="tab-box">
+        <h3>Life on Campus</h3>
+        <div class="photo-row">
+          <div class="photo-card">
+            <img src="images/program_involvement.jpg" alt="UiTM Campus">
+            <div class="photo-label">Involvement in UiTM programs</div>
+          </div>
+          <div class="photo-card">
+            <img src="images/study-group.jpeg" alt="Library Study Session">
+            <div class="photo-label">Library Revision</div>
+          </div>
+          <div class="photo-card">
+            <img src="images/me-in-secondary-school.jpeg" alt="Secondary School Memory">
+            <div class="photo-label">Secondary School Days</div>
+          </div>
+        </div>
+        <p>From early morning lectures to last-minute library discussions with my coursemates, every semester at UiTM has helped me grow more independent and confident in my skills.</p>
+      </div>
+
+    </section>
+
+  </main>
+  <a href="#top" class="back-to-top">&uarr; Top</a>
+  <!-- FOOTER -->
+  <footer>
+    <p><b>Statement of Responsibility &amp; Ownership:</b> This website is created solely for the IMD318 Individual Project at Universiti Teknologi MARA (UiTM). All personal content belongs to Maryam Atiqah Binti Mohd Jelani (December 2026)&copy;.</p>
+    <p>Date Created: 15 October 2026 | Last Updated: 9 December 2026</p>
+  </footer>
+
+</body>
+</html>

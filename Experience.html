@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experience -Maryam's Space-| IMD318</title>
+ <link rel="icon" type="image/gif" href="images/flowers_gif-transparent_flower_gif-pink_flower-blue_flower.gif" />
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+
+  <header>
+    <h1>&#9733; Experience &#9733;</h1>
+    <p class="float-text">My Professional and Academic Journey</p>
+    <div class="cute-audio-box">
+    
+    <audio controls autoplay loop>
+      <source src="music/Piki - Fancy Park (freetouse.com).mp3"audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+  </header>
+
+  <!-- ANIMATED LIVE CLOCK + WORDS UNDERNEATH -->
+  <div class="clock-container">
+    <div id="live-clock" class="animated-clock">00:00:00</div>
+    <p id="clock-words" class="clock-greeting">Loading greeting...</p>
+  </div>
+
+  <script>
+    function runAnimatedClock() {
+      const now = new Date();
+      const hour = now.getHours();
+
+      // Updates the animated digital clock every second
+      document.getElementById("live-clock").innerHTML = "&#9200; " + now.toLocaleTimeString();
+
+      // Updates the words underneath based on the time of day
+      let message = "Welcome to Maryam's Digital Portfolio!";
+      if (hour < 12) {
+        message = "Good Morning! Have a productive day exploring my website.";
+      } else if (hour <= 15) {
+        message = "Good Afternoon! Thanks for stopping by my IMD318 e-portfolio.";
+      } else if (hour <= 19) {
+        message = "Good Evening! Relax and enjoy browsing my portfolio.";
+      }else {
+        message = "Good Night! Thanks for visiting my website.";
+      }
+
+      document.getElementById("clock-words").innerHTML = message;
+    }
+
+    runAnimatedClock();
+    setInterval(runAnimatedClock, 1000);
+  </script>
+  
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="Biodata.html">Biodata</a>
+    <a href="Experience.html" class="active">Experience</a>
+    <a href="Education.html">Education</a>
+    <a href="Family.html">Family</a>
+    <a href="Gallery.html">Gallery</a>
+    <a href="FavSongs.html">Playlist</a>
+  </nav>
+
+  <!-- MAIN CONTENT AREA -->
+  <main>
+
+    <!-- Top White Card with Complex Table -->
+    <section class="card">
+      <h2>My Experience &amp; Involvement</h2>
+      <p>Throughout my time as a Diploma in Information Management student at UiTM, I have gained valuable hands-on experience through part-time roles, faculty event committees, and collaborative academic projects.</p>
+
+      <table style="width: 100%; border-collapse: collapse; margin-top: 15px;">
+        <thead>
+          <tr style="background-color: #673ab7; color: white; text-align: left;">
+            <th style="padding: 12px; border: 1px solid #ddd;">Year</th>
+            <th style="padding: 12px; border: 1px solid #ddd;">Role / Position</th>
+            <th style="padding: 12px; border: 1px solid #ddd;">Organization / Event</th>
+            <th style="padding: 12px; border: 1px solid #ddd;">Key Responsibilities</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Merged Year Cell (rowspan="2") -->
+          <tr>
+            <td rowspan="2" style="padding: 12px; border: 1px solid #ddd; font-weight: bold; background-color: #f3e5f5; text-align: center;">2026</td>
+            <td style="padding: 12px; border: 1px solid #ddd;">Project Group Leader</td>
+            <td style="padding: 12px; border: 1px solid #ddd;">IMD318 &amp; Semester 5 Courses (UiTM)</td>
+            <td style="padding: 12px; border: 1px solid #ddd;">Coordinated team timelines, delegated research tasks, and managed project documentation.</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px; border: 1px solid #ddd;">Event Committee Member</td>
+            <td style="padding: 12px; border: 1px solid #ddd;">Information Management Society, UiTM</td>
+            <td style="padding: 12px; border: 1px solid #ddd;">Assisted with participant registration, digital poster promotion, and event logistics.</td>
+          </tr>
+          <tr>
+            <td style="padding: 12px; border: 1px solid #ddd; font-weight: bold; background-color: #f3e5f5; text-align: center;">2025</td>
+            <td style="padding: 12px; border: 1px solid #ddd;">Part-Time Retail / Cafe Crew</td>
+            <td style="padding: 12px; border: 1px solid #ddd;">Local Cafe / Store</td>
+            <td style="padding: 12px; border: 1px solid #ddd;">Handled customer orders, cashiering, inventory restocking, and daily opening/closing checks.</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <!-- Merged Footer Cell (colspan="4") -->
+          <tr style="background-color: #424242; color: white; text-align: center;">
+            <td colspan="4" style="padding: 10px; border: 1px solid #ddd;"><i>Total Practical &amp; Campus Involvement: 2025 &ndash; 2026</i></td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <!-- Pure HTML & CSS Tabs -->
+    <section>
+      <input type="radio" name="page-tabs" id="tab1" class="tab-radio" checked>
+      <label for="tab1" class="tab-label">Campus &amp; Leadership</label>
+
+      <input type="radio" name="page-tabs" id="tab2" class="tab-radio">
+      <label for="tab2" class="tab-label">Work &amp; Volunteering</label>
+
+      <input type="radio" name="page-tabs" id="tab3" class="tab-radio">
+      <label for="tab3" class="tab-label">Skills Gained</label>
+
+      <!-- Tab 1 -->
+      <div id="box1" class="tab-box">
+        <h3>UiTM Student Activities</h3>
+        <p>Being active in Semester 5 has taught me how to balance deadlines with teamwork. Whether leading group presentations or helping out during faculty programs, I enjoy keeping tasks organized and supporting my teammates.</p>
+      </div>
+
+      <!-- Tab 2 -->
+      <div id="box2" class="tab-box">
+        <h3>Part-Time &amp; Community Experience</h3>
+        <p>Working in fast-paced customer service and volunteering during community events helped me build confidence, patience, and strong communication skills when dealing with people from all backgrounds.</p>
+      </div>
+
+      <!-- Tab 3 -->
+      <div id="box3" class="tab-box">
+        <h3>Core Competencies</h3>
+        <ul class="purple-list">
+          <li><b>Information &amp; Records Management:</b> Organizing digital files, metadata cataloging, and archiving.</li>
+          <li><b>Web Design Basics:</b> Hand-coding responsive layouts using semantic HTML5 and custom CSS.</li>
+          <li><b>Leadership &amp; Teamwork:</b> Coordinating group assignments and meeting strict academic deadlines.</li>
+          <li><b>Communication:</b> Bilingual communication in Bahasa Melayu and English for presentations and service roles.</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <a href="#top" class="back-to-top">&uarr; Top</a>
+  <!-- FOOTER -->
+  <footer>
+    <p><b>Statement of Responsibility &amp; Ownership:</b> This website is created solely for the IMD318 Individual Project at Universiti Teknologi MARA (UiTM). All personal content belongs to Maryam Atiqah Binti Mohd Jelani (December 2026)&copy;.</p>
+    <p>Date Created: 15 October 2026 | Last Updated: 9 December 2026</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,241 @@
+/* 1. General Page Setup (Grey Background) */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eeeeee; /* Light Grey */
+  color: #333333;            /* Dark Grey Text */
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* 2. Top Purple Header Banner */
+header {
+  /* Rich multi-tone purple gradient */
+  background: linear-gradient(135deg, #4a148c 0%, #673ab7 50%, #7e57c2 100%);
+  color: white;
+  text-align: center;
+  padding: 40px 25px;
+  border-bottom: 4px solid #d1c4e9; /* Soft lavender accent line */
+  position: relative;
+  overflow: hidden;
+  /* Subtle scattered silhouette stars */
+  background-image: 
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cpolygon points='20,5 23,14 32,14 25,19 27,28 20,23 13,28 15,19 8,14 17,14' fill='rgba(255,255,255,0.12)'/%3E%3Cpolygon points='85,65 87,72 94,72 88,76 90,83 85,79 80,83 82,76 76,72 83,72' fill='rgba(255,255,255,0.09)'/%3E%3Ccircle cx='55' cy='30' r='1.5' fill='rgba(255,255,255,0.25)'/%3E%3Ccircle cx='105' cy='20' r='2' fill='rgba(255,255,255,0.20)'/%3E%3C/svg%3E"),
+    linear-gradient(135deg, #4a148c 0%, #673ab7 50%, #7e57c2 100%);
+}
+
+header h1 {
+  font-size: 2.3rem;
+  letter-spacing: 1.5px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.25); /* Makes text pop */
+  margin-bottom: 8px;
+}
+
+header p {
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.15); /* Cute frosted pill badge */
+  padding: 5px 18px;
+  border-radius: 20px;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+}
+
+
+/* 3. Dark Grey Navigation Bar */
+nav {
+  background-color: #352655; /* Dark Purple */
+  overflow: hidden;
+  text-align: center;
+}
+
+nav a {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  padding: 14px 20px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  background-color: #7e57c2; /* Soft Purple on Hover */
+}
+
+/* Highlights the current active page */
+nav a.active {
+  background-color: #673ab7; /* Deep Purple */
+}
+
+/* Smooth scroll for anchor links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Cute Floating Back-to-Top Anchor Button */
+.back-to-top {
+  position: fixed;
+  bottom: 72px; /* Sits neatly right above your music pill */
+  right: 22px;
+  background-color: #673ab7;
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 25px;
+  border: 2px solid #d1c4e9;
+  font-size: 0.85rem;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(74, 20, 140, 0.3);
+  z-index: 998;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.back-to-top:hover {
+  background-color: #4a148c;
+  transform: translateY(-3px);
+}
+
+/* 4. Centered Main Container & White Cards */
+main {
+  max-width: 900px;
+  margin: 25px auto;
+  padding: 0 15px;
+}
+
+.card {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* 5. Pure HTML & CSS Tabs (No JavaScript) */
+.tab-radio {
+  display: none;
+}
+
+.tab-label {
+  display: inline-block;
+  padding: 12px 22px;
+  background-color: #352655; /* Dark Purple */
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 5px 5px 0 0;
+}
+
+.tab-label:hover {
+  background-color: #7e57c2;
+}
+
+.tab-radio:checked + .tab-label {
+  background-color: #673ab7; /* Deep Purple */
+}
+
+.tab-box {
+  display: none;
+  background-color: white;
+  padding: 20px;
+  border-top: 4px solid #673ab7;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#tab1:checked ~ #box1,
+#tab2:checked ~ #box2,
+#tab3:checked ~ #box3 {
+  display: block;
+}
+
+.photo-row {
+  display: flex;
+  gap: 15px;           /* Adds space between the photos */
+  margin-bottom: 15px; /* Adds space below the photos before your paragraph */
+}
+
+.photo-row img {
+  width: 250px;
+  height: 180px;
+  object-fit: cover;   /* Prevents photos from looking stretched or squished */
+  border-radius: 8px;
+}
+
+/* 6. Custom Purple List Marker (Criterion 4) */
+ul.purple-list {
+  list-style-type: none;
+  padding-left: 10px;
+}
+
+ul.purple-list li::before {
+  content: "◆ ";
+  color: #673ab7;
+  font-weight: bold;
+}
+
+
+/* 7. Simple Floating Animation (Criterion 7) */
+.float-text {
+  animation: floatMove 2.5s ease-in-out infinite;
+}
+
+.side-by-side {
+  display: flex;
+  align-items: center; /* Vertically centers the text next to the photo */
+  gap: 20px;           /* Adds space between the photo and text */
+}
+
+@keyframes floatMove {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-5px); }
+}
+
+/* 8. Bottom Footer */
+footer {
+  background-color: #424242; /* Dark Grey */
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  font-size: 14px;
+}
+
+/* Animated Live Clock Widget */
+.clock-container {
+  background-color: #4a148c; /* Deepest purple */
+  color: white;
+  text-align: center;
+  padding: 15px 20px;
+  border-top: 3px solid #d1c4e9;
+}
+
+.animated-clock {
+  display: inline-block;
+  font-size: 1.6rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 6px 20px;
+  border-radius: 25px;
+  border: 1px solid #d1c4e9;
+  margin-bottom: 6px;
+  /* Gentle glowing pulse animation */
+  animation: clockGlow 2s infinite alternate ease-in-out;
+}
+
+.clock-greeting {
+  font-size: 0.95rem;
+  color: #f3e5f5;
+  margin: 0;
+}
+
+@keyframes clockGlow {
+  from {
+    box-shadow: 0 0 5px rgba(209, 196, 233, 0.3);
+    transform: scale(1);
+  }
+  to {
+    box-shadow: 0 0 16px rgba(255, 255, 255, 0.7);
+    transform: scale(1.03);
+  }
+}
+
+
+
