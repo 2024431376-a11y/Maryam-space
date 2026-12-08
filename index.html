@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Maryam's Space | IMD318</title>
+  <link rel="icon" type="image/gif" href="images/flowers_gif-transparent_flower_gif-pink_flower-blue_flower.gif">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <header>
+    <h1>&#9733; Homepage | Welcome to My Website &#9733;</h1>
+    <p class="float-text">IMD318: Introduction to Web Content Management &amp; Design</p>
+  <div class="cute-audio-box">
+    
+    <audio controls autoplay loop>
+      <source src="music/Piki - Fancy Park (freetouse.com).mp3"audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </header>
+
+  <!--ANIMATED LIVE CLOCK + WORDS UNDERNEATH-->
+  <div class="clock-container">
+    <div id="live-clock" class="animated-clock">00:00:00</div>
+    <p id="clock-words" class="clock-greeting">Loading greeting...</p>
+  </div>
+
+  <nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="Biodata.html">Biodata</a>
+    <a href="Experience.html">Experience</a>
+    <a href="Education.html">Education</a>
+    <a href="Family.html">Family</a>
+    <a href="Gallery.html">Gallery</a>
+    <a href="FavSongs.html">Playlist</a>
+  </nav>
+
+  <!--MAIN CONTENT AREA-->
+  <main>
+   <!--MARYAM'S SPACE: INTERACTIVE IMAGE MAP & RUBRIC SHOWCASE-->
+    <section id="maryams-space" class="card">
+      <h2>&#10024; Explore Maryam&rsquo;s Space &#10024;</h2>
+      <p>Welcome to my interactive corner as a <u>5<sup>th</sup> semester</u> <abbr title="Diploma in Information Management">IM110</abbr> student! Click on the <b>envelopes</b>, <b>vinyl records</b>, <b>camera</b>, or <b>polaroids</b> in the collage below to jump directly to my pages and socials:</p>
+
+      <!--INTERACTIVE IMAGE MAP-->
+      <div style="text-align: center; overflow-x: auto; margin: 18px 0;">
+        <img src="maryam's space map.png" 
+             alt="Maryam's Space Interactive Collage" 
+             usemap="#maryamspacemap" 
+             width="800" 
+             height="450" 
+             style="border-radius: 12px; border: 3px solid #673ab7;">
+
+        <map name="maryamspacemap">
+          <!--Envelopes as Email -->
+<area shape="rect" coords="54,100,233,283" 
+      href="https://mail.google.com/mail/?view=cm&fs=1&to=maryam@gmail.com&su=Hello%20Maryam!" 
+      target="_blank" 
+      alt="Email Maryam via Gmail" 
+      title="Compose an Email to me in Gmail!">
+
+          <!--Vinyl Records as Gallery Video Corner-->
+          <area shape="rect" coords="99,214,428,447" 
+                href="FavSongs.html#video-showcase" 
+                alt="Favorite Songs" 
+                title="Check out my Playlist!">
+
+          <!--Vintage Camera as Gallery Page-->
+          <area shape="rect" coords="546,307,737,444" 
+                href="Gallery.html" 
+                alt="Photo Gallery" 
+                title="View my Photo Gallery">
+
+          <!-- Avatar Polaroid (@Ccruz...) -> Game Profile -->
+          <area shape="rect" coords="234,78,395,206" 
+                href="https://www.roblox.com/share?code=e7d32c83bfe3084dbc030fa0905954f1&type=Profile&source=ProfileShare&stamp=1796736374381" 
+                target="_blank" 
+                alt="My Roblox Profile" 
+                title="Visit my Personal Roblox Profile">
+
+          <!-- Group Photo Polaroid -> Class Instagram -->
+          <area shape="rect" coords="394,154,587,308" 
+                href="https://www.instagram.com/decodewith.si1105a?evlk=MXJobWdobHVkZ28xMg==" 
+                target="_blank" 
+                alt="Class Instagram" 
+                title="Visit our Class Instagram">
+
+          <!-- Top Event Polaroid -> Gallery Page -->
+          <area shape="rect" coords="422,48,559,146" 
+                href="https://www.instagram.com/tiwq_tiq?jplx=bjlvencwbmR4YjY2" 
+                target="_blank" 
+                alt="My Instagram Profile" 
+                title="See my Personal Instagram Profile">
+
+          <!-- Right Event Polaroid -> Experience Page -->
+          <area shape="rect" coords="596,55,748,286" 
+                href="Experience.html" 
+                alt="My Experience" 
+                title="See my Experience">
+        </map>
+      </div>
+
+      <!-- 2. ANIMATED GIF + TEXT FORMATTING (Pre, Sub, Sup, Underline) -->
+      <div style="text-align: center; margin: 15px 0;">
+        <img src="images/flowers_gif-transparent_flower_gif-pink_flower-blue_flower.gif" alt="Animated Flower Divider" style="width: 45px; height: 45px; vertical-align: middle;">
+        <pre style="display: inline-block; background-color: #f3e5f5; color: #4a148c; padding: 8px 16px; border-radius: 8px; margin: 0 10px; vertical-align: middle;">★ Coded with HTML5, CSS3 &amp; 100% Pure Caffeine (C<sub>8</sub>H<sub>10</sub>N<sub>4</sub>O<sub>2</sub>) ★</pre>
+        <img src="images/flowers_gif-transparent_flower_gif-pink_flower-blue_flower.gif" alt="Animated Flower Divider" style="width: 45px; height: 45px; vertical-align: middle;">
+      </div>
+
+      <!-- 3. TWO LISTS SIDE-BY-SIDE: Standard <ul> & Ordered <ol> -->
+      <div class="side-by-side" style="margin-top: 18px; align-items: flex-start;">
+        <div style="flex: 1; background-color: #f9f9f9; padding: 15px; border-radius: 10px; border: 1px solid #ddd;">
+          <h3 style="color: #673ab7; margin-bottom: 8px;">What&rsquo;s Inside the Map (Unordered List):</h3>
+          <ul style="list-style-type: circle; margin-left: 22px; line-height: 1.8;">
+            <li><b>Purple Envelopes:</b> Direct email link</li>
+            <li><b>Vinyl Records:</b> Multimedia &amp; music vibes</li>
+            <li><b>Polaroids:</b> Personal &amp; Class Instagram + Experience</li>
+            <li><b>Vintage Camera:</b> Full Photo Gallery</li>
+          </ul>
+        </div>
+
+        <div style="flex: 1; background-color: #f9f9f9; padding: 15px; border-radius: 10px; border: 1px solid #ddd;">
+          <h3 style="color: #673ab7; margin-bottom: 8px;">Recommended Order to Explore (Ordered List):</h3>
+          <ol style="margin-left: 22px; line-height: 1.8;">
+            <li>Start with my <b>Biodata</b> to meet me</li>
+            <li>Check out my <b>10 Siblings</b> on the Family page</li>
+            <li>Browse my <b>Experience &amp; Education</b></li>
+            <li>End at the <b>Gallery</b> for videos &amp; photos</li>
+          </ol>
+        </div>
+      </div>
+
+      <!-- 4. INTERACTIVE QUOTE BUTTON -->
+      <div style="text-align: center; background-color: #f3e5f5; padding: 15px; border-radius: 10px; margin-top: 18px;">
+        <button type="button" onclick="showRandomQuote()" style="background-color: #673ab7; color: white; border: none; padding: 10px 20px; border-radius: 25px; font-weight: bold; cursor: pointer;">
+          &#10024; Click for Maryam&rsquo;s Quote of the Day
+        </button>
+        <p id="daily-quote" style="margin-top: 10px; font-style: italic; color: #4a148c;">&ldquo;Small steps every day lead to big achievements.&rdquo;</p>
+      </div>
+
+      <!-- 5. EXTERNAL LINKS & THUMBNAILS -->
+      <div style="text-align: center; margin-top: 18px;">
+        <p style="margin-bottom: 10px;"><b>Quick Campus Shortcuts (Click Thumbnails):</b></p>
+        <a href="https://www.uitm.edu.my" target="_blank" title="Visit UiTM Official Portal" style="margin: 0 8px;">
+          <img src="images/uitm-logo.png" alt="UiTM Portal" style="width: 180px; height: 95px; object-fit: contain; background-color: #ffffff; padding: 10px; border: 2px solid #673ab7; border-radius: 8px;">
+        </a>
+        <a href="https://permata.uitm.edu.my/" target="_blank" title="Visit UiTM Library (PERMATA)" style="margin: 0 8px;">
+          <img src="images/permata font hitam-1.png" alt="UiTM Library PERMATA" style="width: 180px; height: 95px; object-fit: contain; background-color: #ffffff; padding: 10px; border: 2px solid #673ab7; border-radius: 8px;">
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- BACK TO TOP ANCHOR -->
+  <a href="#top" class="back-to-top">&uarr; Top</a>
+
+  <!-- FOOTER -->
+  <footer>
+    <p><b>Statement of Responsibility &amp; Ownership:</b> This website is created solely for the IMD318 Individual Project at Universiti Teknologi MARA (UiTM). All personal content belongs to Maryam Atiqah Binti Mohd Jelani (December 2026)&copy;.</p>
+    <p>Date Created: 15 October 2026 | Last Updated: 9 December 2026</p>
+  </footer>
+
+  <!-- JAVASCRIPT: CLOCK, QUOTE GENERATOR & VINYL AUDIO CONTROLLER -->
+  <script>
+    function runAnimatedClock() {
+      const now = new Date();
+      const hour = now.getHours();
+
+      document.getElementById("live-clock").innerHTML = "&#9200; " + now.toLocaleTimeString();
+
+      let message = "Welcome to Maryam's Digital Portfolio!";
+      if (hour < 12) {
+        message = "Good Morning! Have a productive day exploring my website.";
+      } else if (hour <= 15) {
+        message = "Good Afternoon! Thanks for stopping by my IMD318 e-portfolio.";
+      } else if (hour <= 19) {
+        message = "Good Evening! Relax and enjoy browsing my portfolio.";
+      } else {
+        message = "Good Night! Thanks for visiting my website.";
+      }
+
+      document.getElementById("clock-words").innerHTML = message;
+    }
+
+    runAnimatedClock();
+    setInterval(runAnimatedClock, 1000);
+
+    function showRandomQuote() {
+      const quotes = [
+        "“Small steps every day lead to big achievements.”",
+        "“Organizing information today to build a smarter tomorrow.”",
+        "“Life is sweeter with good coffee, homemade cookies, and 10 siblings!”",
+        "“Every line of code is a step closer to finishing Semester 5 strong.”"
+      ];
+      const randomIndex = Math.floor(Math.random() * quotes.length);
+      document.getElementById("daily-quote").innerHTML = quotes[randomIndex];
+    }
+  </script>
+
+</body>
+</html>
